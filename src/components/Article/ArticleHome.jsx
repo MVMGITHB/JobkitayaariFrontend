@@ -135,9 +135,9 @@ export const ArticleHome = ({ data }) => {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(authorSchema) }}
       />
 
-      <div className="hidden md:block max-w-[1500px] mx-auto pb-2">
+      {/* <div className="hidden md:block max-w-[1500px] mx-auto pb-2">
         <BrandCarousel items={bannerImages} />
-      </div>
+      </div> */}
 
       {/* Mobile */}
       {/* <div className="block md:hidden max-w-[1500px] mx-auto p-4">
